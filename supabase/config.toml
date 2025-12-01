@@ -1,0 +1,8 @@
+# Supabase Local Development Configuration
+
+[api]
+port = 54321
+
+[db]
+port = 5432
+major_version = 15
